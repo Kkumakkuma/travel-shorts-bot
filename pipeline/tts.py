@@ -15,10 +15,15 @@ import time
 
 from config import TTS_PITCH, TTS_RATE, TTS_VOICE
 
+try:
+    from config import TTS_VOICE_FALLBACK
+except ImportError:  # 옛 config
+    TTS_VOICE_FALLBACK = None
+
 log = logging.getLogger("travelbot.tts")
 
 
-async def _synth_with_words(text: str, output_path: str):
+async def _synth_with_words(text: str, output_path: str, voice: str = TTS_VOICE):
     """텍스트 → mp3 저장 + word_cues [{text, start, end}] 반환.
 
     edge-tts WordBoundary 이벤트의 offset/duration은 100ns 단위.
@@ -27,10 +32,10 @@ async def _synth_with_words(text: str, output_path: str):
     word_cues = []
     try:
         communicate = edge_tts.Communicate(
-            text, TTS_VOICE, rate=TTS_RATE, pitch=TTS_PITCH, boundary="WordBoundary")
+            text, voice, rate=TTS_RATE, pitch=TTS_PITCH, boundary="WordBoundary")
     except TypeError:
         # edge-tts 6.x: boundary 인자 없음 (기본이 word boundary라 그대로 정상)
-        communicate = edge_tts.Communicate(text, TTS_VOICE, rate=TTS_RATE, pitch=TTS_PITCH)
+        communicate = edge_tts.Communicate(text, voice, rate=TTS_RATE, pitch=TTS_PITCH)
     with open(output_path, "wb") as f:
         async for chunk in communicate.stream():
             ctype = chunk.get("type")
@@ -47,13 +52,13 @@ async def _synth_with_words(text: str, output_path: str):
     return word_cues
 
 
-def synth(text: str, output_path: str, retries: int = 3) -> list:
+def synth(text: str, output_path: str, retries: int = 3, voice: str = TTS_VOICE) -> list:
     """1라인 합성. 무료 MS 엔드포인트의 간헐 실패(NoAudioReceived/WebSocket 리셋)에
     backoff 재시도 — 실패 1회로 이미 과금된 대본·미디어를 통째로 버리지 않는다."""
     last = None
     for attempt in range(retries):
         try:
-            cues = asyncio.run(_synth_with_words(text, output_path))
+            cues = asyncio.run(_synth_with_words(text, output_path, voice))
             if os.path.exists(output_path) and os.path.getsize(output_path) > 0:
                 return cues
             raise RuntimeError("empty audio file")
@@ -78,11 +83,22 @@ def synth_lines(lines: list, output_dir: str, prefix: str = "tts") -> list:
     [{"text", "path", "duration", "words": [{text, start, end}, ...]}, ...]
     """
     os.makedirs(output_dir, exist_ok=True)
-    out = []
-    for i, text in enumerate(lines):
-        path = os.path.join(output_dir, f"{prefix}_{i:02d}.mp3")
-        word_cues = synth(text, path)
-        dur = get_duration(path)
-        out.append({"text": text, "path": path, "duration": dur, "words": word_cues})
-        log.info(f"tts[{i}] {dur:.2f}s words={len(word_cues)} — {text[:60]}")
-    return out
+
+    def _run(voice: str) -> list:
+        out = []
+        for i, text in enumerate(lines):
+            path = os.path.join(output_dir, f"{prefix}_{i:02d}.mp3")
+            word_cues = synth(text, path, voice=voice)
+            dur = get_duration(path)
+            out.append({"text": text, "path": path, "duration": dur, "words": word_cues})
+            log.info(f"tts[{i}] {dur:.2f}s words={len(word_cues)} — {text[:60]}")
+        return out
+
+    try:
+        return _run(TTS_VOICE)
+    except RuntimeError as e:
+        if not TTS_VOICE_FALLBACK or TTS_VOICE_FALLBACK == TTS_VOICE:
+            raise
+        # 2026-11-28: 기본 목소리가 막힌 날 — 한 영상 안에 목소리가 섞이지 않게 모든 라인을 대체 목소리로 다시 만든다
+        log.warning(f"기본 목소리 {TTS_VOICE} 실패({e}) → 대체 목소리 {TTS_VOICE_FALLBACK} 로 전체 다시 합성")
+        return _run(TTS_VOICE_FALLBACK)
