@@ -1,0 +1,177 @@
+{
+  "author": "claude",
+  "animal_key": "cape_town_south_africa",
+  "display": "Cape Town",
+  "single": "Cape Town",
+  "country": "South Africa",
+  "category": "africa_safari",
+  "landmark_lock": "Cape Town, South Africa — Boulders Beach African penguins in Simon's Town, Table Mountain",
+  "confusion_pair": [],
+  "angle": "hidden_gem",
+  "format": "classic_trivia",
+  "hook_line": "In the 1980s, wild penguins moved onto a beach in Cape Town, and they're still there.",
+  "hook": "PENGUINS MOVED ONTO THIS BEACH",
+  "intro": "In the 1980s, wild penguins moved onto a beach in Cape Town, and they're still there.",
+  "facts": [
+    "It's called Boulders Beach, in Simon's Town. The first egg was laid in March 1985, and as birds arrived from nearby islands, the breeding population grew to about 3,900 by 2005.",
+    "The African penguins that live here used to be called jackass penguins, because they bray like donkeys.",
+    "And the black spots on their chests are different on every bird, so people use them to tell the penguins apart.",
+    "But the species is now critically endangered, with fewer than 10,000 breeding pairs left in the wild.",
+    "This colony is smaller now, too. But in 2026, it counted about 790 breeding pairs, up from 698 a year earlier."
+  ],
+  "outro": "Save this for Cape Town.",
+  "title_en": "Wild Penguins Moved Onto This Cape Town Beach 🤯",
+  "title_ko": "케이프타운의 이 해변에는 야생 펭귄이 이사 와서 산다 🤯",
+  "description_en": "How a wild African penguin colony began at Boulders Beach in the 1980s, why they were called jackass penguins, how people tell them apart, how endangered the species is now, and what the 2026 count found. #shorts #travel #capetown #penguins #wander",
+  "description_ko": "1980년대 볼더스 비치에 생긴 야생 아프리카펭귄 서식지, 당나귀 펭귄이라 불린 까닭, 한 마리씩 구별하는 방법, 멸종 위기 상황, 그리고 2026년 조사 결과까지. #여행 #케이프타운 #펭귄 #남아공여행",
+  "comment": "Cape Town: penguins at Boulders Beach first, or Table Mountain?",
+  "tags": [
+    "shorts",
+    "travel",
+    "cape town",
+    "south africa",
+    "boulders beach",
+    "penguins",
+    "african penguin",
+    "simons town",
+    "wander",
+    "travel tips"
+  ],
+  "pexels_keywords": [
+    "Cape Town Boulders Beach penguins",
+    "Boulders Beach penguins",
+    "African penguins beach",
+    "Cape Town penguin colony",
+    "Cape Town Table Mountain",
+    "Simon's Town Cape Town"
+  ],
+  "fact_keywords": [
+    "Boulders Beach penguins",
+    "African penguins South Africa",
+    "African penguin close up",
+    "Boulders Beach penguin colony",
+    "Cape Town penguins walking"
+  ],
+  "clips": [
+    [
+      9116193,
+      5592502,
+      9116190
+    ],
+    [
+      9116154,
+      9140349,
+      31155260
+    ],
+    [
+      9140354,
+      9140356,
+      36107883
+    ],
+    [
+      9116188,
+      41083383,
+      31181956
+    ],
+    [
+      9116156,
+      9116157,
+      41083454
+    ]
+  ],
+  "localizations": {
+    "ko": {
+      "title": "케이프타운의 이 해변에는 야생 펭귄이 이사 와서 산다 🤯",
+      "description": "1980년대 볼더스 비치에 생긴 야생 아프리카펭귄 서식지, 당나귀 펭귄이라 불린 까닭, 한 마리씩 구별하는 방법, 멸종 위기 상황, 그리고 2026년 조사 결과까지. #여행 #케이프타운 #펭귄 #남아공여행"
+    },
+    "ja": {
+      "title": "ケープタウンのこのビーチには野生のペンギンが引っ越してきた 🤯",
+      "description": "1980年代にボルダーズ・ビーチに野生のケープペンギンのコロニーができた経緯、ジャッカスペンギンと呼ばれた理由、1羽ずつ見分ける方法、絶滅の危機、そして2026年の調査結果まで。#旅行 #ケープタウン #ペンギン #南アフリカ旅行"
+    },
+    "es": {
+      "title": "Pingüinos salvajes se mudaron a esta playa de Ciudad del Cabo 🤯",
+      "description": "Cómo empezó en los años ochenta una colonia salvaje de pingüinos africanos en Boulders Beach, por qué los llamaban pingüinos burro, cómo se distinguen, lo amenazada que está la especie y qué halló el censo de 2026. #viajes #ciudaddelcabo #pingüinos #sudafrica"
+    },
+    "pt": {
+      "title": "Pinguins selvagens se mudaram para esta praia na Cidade do Cabo 🤯",
+      "description": "Como uma colônia selvagem de pinguins-africanos começou em Boulders Beach nos anos 1980, por que eram chamados de pinguins-burro, como são reconhecidos, o quanto a espécie está ameaçada e o que mostrou a contagem de 2026. #viagem #cidadedocabo #pinguins #africadosul"
+    },
+    "de": {
+      "title": "Wilde Pinguine zogen an diesen Strand in Kapstadt 🤯",
+      "description": "Wie in den 1980ern am Boulders Beach eine wilde Kolonie von Brillenpinguinen entstand, warum man sie früher auf Englisch „jackass penguins“ nannte, wie man sie unterscheidet, wie bedroht die Art heute ist und was die Zählung 2026 ergab. #reisen #kapstadt #pinguine #südafrika"
+    },
+    "fr": {
+      "title": "Des manchots sauvages se sont installés sur cette plage du Cap 🤯",
+      "description": "Comment une colonie sauvage de manchots du Cap est née à Boulders Beach dans les années 1980, pourquoi on les appelait manchots ânes, comment on les distingue, à quel point l'espèce est menacée et ce qu'a montré le comptage de 2026. #voyage #lecap #manchots #afriquedusud"
+    },
+    "hi": {
+      "title": "केप टाउन के इस समुद्र तट पर जंगली पेंगुइन आ बसे 🤯",
+      "description": "1980 के दशक में बोल्डर्स बीच पर अफ़्रीकी पेंगुइनों की जंगली बस्ती कैसे शुरू हुई, उन्हें गधा पेंगुइन क्यों कहा जाता था, लोग उन्हें कैसे पहचानते हैं, प्रजाति कितने ख़तरे में है और 2026 की गिनती में क्या मिला। #यात्रा #केपटाउन #travel #capetown #penguins"
+    }
+  },
+  "captions": {
+    "ko": [
+      "1980년대에 야생 펭귄이 케이프타운의 한 해변으로 이사 왔고, 지금도 그곳에 삽니다.",
+      "사이먼스타운의 볼더스 비치입니다. 1985년 3월 첫 알이 나왔고, 가까운 섬에서 펭귄이 건너오면서 2005년에는 번식하는 펭귄이 약 3,900마리로 늘었습니다.",
+      "이곳에 사는 아프리카펭귄은 당나귀처럼 울어서 예전에 '당나귀 펭귄'이라고 불렸습니다.",
+      "가슴의 검은 점은 한 마리 한 마리 다 달라서, 사람들은 이 점을 보고 펭귄을 구별합니다.",
+      "하지만 이 종은 지금 멸종 위급 단계로, 야생에 남은 번식 쌍이 1만 쌍도 안 됩니다.",
+      "이곳의 펭귄 수도 예전보다 줄었습니다. 그래도 2026년 조사에서는 번식 쌍이 약 790쌍으로, 1년 전 698쌍보다 늘었습니다.",
+      "케이프타운 여행 전에 저장해 두세요."
+    ],
+    "ja": [
+      "1980年代、野生のペンギンがケープタウンのあるビーチに引っ越してきて、今もそこにいます。",
+      "サイモンズタウンのボルダーズ・ビーチです。1985年3月に最初の卵が産まれ、近くの島からも仲間が来て、2005年には繁殖する鳥が約3,900羽に増えました。",
+      "ここに住むケープペンギンは、ロバのように鳴くので、昔は「ジャッカス（雄ロバ）ペンギン」と呼ばれていました。",
+      "胸の黒い斑点は1羽ごとに違うので、人はそれを見てペンギンを見分けます。",
+      "でもこの種は今、深刻な絶滅の危機にあり、野生の繁殖つがいは1万組を下回っています。",
+      "このコロニーのペンギンの数も、以前より減っています。それでも2026年の調査では繁殖つがいが約790組で、前年の698組から増えました。",
+      "ケープタウン旅行の前に保存しておいてください。"
+    ],
+    "es": [
+      "En los años ochenta, unos pingüinos salvajes se mudaron a una playa de Ciudad del Cabo, y ahí siguen.",
+      "Es Boulders Beach, en Simon's Town. El primer huevo se puso en marzo de 1985 y, con aves llegadas de islas cercanas, la población reproductora creció hasta unos 3.900 ejemplares en 2005.",
+      "A los pingüinos africanos que viven aquí antes los llamaban pingüinos burro, porque rebuznan como burros.",
+      "Las manchas negras del pecho son distintas en cada ave, así que la gente las usa para distinguirlos.",
+      "Pero la especie está ahora en peligro crítico, con menos de 10.000 parejas reproductoras en libertad.",
+      "Esta colonia también es más pequeña que antes. Pero en 2026 se contaron unas 790 parejas reproductoras, frente a las 698 del año anterior.",
+      "Guarda esto para tu viaje a Ciudad del Cabo."
+    ],
+    "pt": [
+      "Nos anos 1980, pinguins selvagens se mudaram para uma praia na Cidade do Cabo, e continuam lá.",
+      "É Boulders Beach, em Simon's Town. O primeiro ovo foi posto em março de 1985 e, com aves vindas de ilhas próximas, a população reprodutora chegou a cerca de 3.900 aves em 2005.",
+      "Os pinguins-africanos que vivem aqui já foram chamados de pinguins-burro, porque zurram como burros.",
+      "As manchas pretas do peito são diferentes em cada ave, e é por elas que as pessoas reconhecem os pinguins.",
+      "Mas a espécie está hoje criticamente ameaçada, com menos de 10 mil casais reprodutores na natureza.",
+      "Esta colônia também está menor. Mas, em 2026, foram contados cerca de 790 casais reprodutores, contra 698 no ano anterior.",
+      "Salve este vídeo para a sua viagem à Cidade do Cabo."
+    ],
+    "de": [
+      "In den 1980ern zogen wilde Pinguine an einen Strand in Kapstadt, und sie sind immer noch da.",
+      "Es ist der Boulders Beach in Simon's Town. Das erste Ei wurde im März 1985 gelegt, und mit Vögeln von nahen Inseln wuchs der Brutbestand bis 2005 auf rund 3.900 Vögel.",
+      "Die Brillenpinguine, die hier leben, hießen auf Englisch früher „jackass penguins“, weil sie wie Esel schreien.",
+      "Die schwarzen Flecken auf der Brust sind bei jedem Vogel anders, deshalb kann man die Pinguine daran unterscheiden.",
+      "Doch die Art ist heute vom Aussterben bedroht: In freier Wildbahn gibt es weniger als 10.000 Brutpaare.",
+      "Auch diese Kolonie ist kleiner geworden. Aber 2026 wurden rund 790 Brutpaare gezählt, im Jahr davor waren es 698.",
+      "Speichere das für deine Reise nach Kapstadt."
+    ],
+    "fr": [
+      "Dans les années 1980, des manchots sauvages se sont installés sur une plage du Cap, et ils y sont toujours.",
+      "C'est Boulders Beach, à Simon's Town. Le premier œuf y a été pondu en mars 1985 et, avec des oiseaux venus des îles voisines, la population reproductrice a atteint environ 3 900 oiseaux en 2005.",
+      "Les manchots du Cap qui vivent ici étaient autrefois surnommés manchots ânes, parce qu'ils braient comme des ânes.",
+      "Les taches noires de leur poitrine sont différentes chez chaque oiseau, et c'est ainsi qu'on les distingue.",
+      "Mais l'espèce est aujourd'hui en danger critique, avec moins de 10 000 couples reproducteurs à l'état sauvage.",
+      "Cette colonie aussi a diminué. Mais en 2026, on y a compté environ 790 couples reproducteurs, contre 698 un an plus tôt.",
+      "Enregistrez cette vidéo pour votre voyage au Cap."
+    ],
+    "hi": [
+      "1980 के दशक में जंगली पेंगुइन केप टाउन के एक समुद्र तट पर आ बसे, और वे आज भी वहीं हैं।",
+      "यह साइमन्स टाउन का बोल्डर्स बीच है। पहला अंडा मार्च 1985 में दिया गया, और पास के द्वीपों से पक्षी आते गए, तो 2005 तक यहाँ प्रजनन करने वाले पक्षी क़रीब 3,900 हो गए।",
+      "यहाँ रहने वाले अफ़्रीकी पेंगुइनों को पहले गधा पेंगुइन कहा जाता था, क्योंकि वे गधे की तरह रेंकते हैं।",
+      "उनकी छाती के काले धब्बे हर पक्षी में अलग होते हैं, और लोग इन्हीं से उन्हें पहचानते हैं।",
+      "लेकिन यह प्रजाति अब गंभीर रूप से संकटग्रस्त है, और प्राकृतिक आवास में 10,000 से भी कम प्रजनन जोड़े बचे हैं।",
+      "यह बस्ती भी अब छोटी हो गई है। फिर भी 2026 में क़रीब 790 प्रजनन जोड़े गिने गए, जबकि एक साल पहले 698 थे।",
+      "केप टाउन की यात्रा के लिए यह वीडियो सेव कर लीजिए।"
+    ]
+  }
+}

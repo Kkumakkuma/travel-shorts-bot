@@ -1,0 +1,180 @@
+{
+  "author": "claude",
+  "animal_key": "milan_italy",
+  "display": "Milan",
+  "single": "Milan",
+  "country": "Italy",
+  "category": "europe_city",
+  "landmark_lock": "Milan, Italy — Duomo di Milano marble facade, spires, rooftop, Piazza del Duomo",
+  "confusion_pair": [
+    "Rome",
+    "Florence"
+  ],
+  "angle": "history_story",
+  "format": "classic_trivia",
+  "hook_line": "Milan's cathedral has been using marble from the same quarry since 1387.",
+  "hook": "ONE QUARRY SINCE 1387",
+  "intro": "Milan's cathedral has been using marble from the same quarry since 1387.",
+  "facts": [
+    "The Duomo was first planned in brick, until Milan's ruler, Gian Galeazzo Visconti, chose marble instead.",
+    "He granted the cathedral's builders the use of the Candoglia quarry, northwest of Milan, and free transport of the marble by water.",
+    "The stone went down a river to Lake Maggiore, along the Ticino and a canal, then through locks to a small lake a few hundred meters from the building site.",
+    "Marble kept coming to Milan by water until 1920, and after that, it came by road.",
+    "The quarry still supplies the cathedral, and at a marble yard in Milan, sculptors finish new pieces for it today."
+  ],
+  "outro": "Save this for Milan.",
+  "title_en": "Milan's Cathedral Has Used the Same Quarry Since 1387 🤯",
+  "title_ko": "밀라노 대성당은 1387년부터 같은 채석장 대리석을 쓴다 🤯",
+  "description_en": "The brick plan that turned into marble, the right to use the Candoglia quarry from 1387, the free transport by water to the heart of Milan, the end of marble by water in 1920, and the marble yard still at work today. #shorts #travel #milan #duomodimilano #wander",
+  "description_ko": "벽돌로 지으려다 대리석으로 바뀐 계획, 1387년부터 쓰게 된 칸돌리아 채석장, 밀라노 한복판까지 물길로 이어진 무료 운송, 1920년에 끝난 물길 운반, 그리고 지금도 돌아가는 대리석 작업장까지. #여행 #밀라노 #밀라노대성당 #이탈리아여행",
+  "comment": "Milan: would you go up to the Duomo's rooftop, or stay down in the square?",
+  "tags": [
+    "shorts",
+    "travel",
+    "milan",
+    "italy",
+    "duomo di milano",
+    "milan cathedral",
+    "candoglia marble",
+    "italy travel",
+    "wander",
+    "travel tips"
+  ],
+  "pexels_keywords": [
+    "Milan Duomo cathedral",
+    "Milan cathedral marble facade",
+    "Milan Duomo rooftop spires",
+    "Milan Navigli canal",
+    "Milan Duomo square",
+    "Milan cathedral statues"
+  ],
+  "fact_keywords": [
+    "Milan Duomo cathedral",
+    "Milan cathedral marble facade",
+    "Milan Navigli canal",
+    "Milan Duomo square",
+    "Milan cathedral rooftop statues"
+  ],
+  "clips": [
+    [
+      40935098,
+      31846457,
+      29748704
+    ],
+    [
+      34576155,
+      40935103,
+      36210185
+    ],
+    [
+      34562574,
+      34562576,
+      34562573
+    ],
+    [
+      34576139,
+      36210182,
+      40450935
+    ],
+    [
+      34576156,
+      19395076,
+      33342425
+    ]
+  ],
+  "localizations": {
+    "ko": {
+      "title": "밀라노 대성당은 1387년부터 같은 채석장 대리석을 쓴다 🤯",
+      "description": "벽돌로 지으려다 대리석으로 바뀐 계획, 1387년부터 쓰게 된 칸돌리아 채석장, 밀라노 한복판까지 물길로 이어진 무료 운송, 1920년에 끝난 물길 운반, 그리고 지금도 돌아가는 대리석 작업장까지. #여행 #밀라노 #밀라노대성당 #이탈리아여행"
+    },
+    "ja": {
+      "title": "ミラノ大聖堂は1387年から同じ採石場の大理石を使っている 🤯",
+      "description": "れんがの計画が大理石に変わったいきさつ、1387年から使えるようになったカンドリア採石場、ミラノの中心まで続いた無料の水上輸送、1920年に終わった水運、そして今も動く大理石の作業場まで。#旅行 #ミラノ #ミラノ大聖堂 #イタリア旅行"
+    },
+    "es": {
+      "title": "La catedral de Milán usa la misma cantera desde 1387 🤯",
+      "description": "El cambio del ladrillo al mármol, el derecho a usar la cantera de Candoglia desde 1387, el transporte gratuito por agua hasta el corazón de Milán, el fin de ese transporte en 1920 y el taller de mármol que sigue en marcha. #viajes #milan #duomodimilano #italia"
+    },
+    "pt": {
+      "title": "A catedral de Milão usa a mesma pedreira desde 1387 🤯",
+      "description": "A troca do tijolo pelo mármore, o direito de usar a pedreira de Candoglia desde 1387, o transporte gratuito por água até o coração de Milão, o fim desse transporte em 1920 e a oficina de mármore que funciona até hoje. #viagem #milao #duomodimilano #italia"
+    },
+    "de": {
+      "title": "Der Mailänder Dom nutzt seit 1387 denselben Steinbruch 🤯",
+      "description": "Der Wechsel von Backstein zu Marmor, das Recht, ab 1387 den Steinbruch von Candoglia zu nutzen, der kostenlose Transport auf dem Wasserweg bis ins Herz von Mailand, das Ende der Marmortransporte auf dem Wasser 1920 und die bis heute aktive Marmorwerkstatt. #reisen #mailand #mailänderdom #italien"
+    },
+    "fr": {
+      "title": "La cathédrale de Milan utilise la même carrière depuis 1387 🤯",
+      "description": "Le projet en brique devenu marbre, le droit d'utiliser la carrière de Candoglia dès 1387, le transport gratuit par voie d'eau jusqu'au cœur de Milan, la fin de ce trajet en 1920 et l'atelier de marbre toujours en activité. #voyage #milan #duomodemilan #italie"
+    },
+    "hi": {
+      "title": "मिलान का कैथेड्रल 1387 से एक ही खदान का संगमरमर इस्तेमाल कर रहा है 🤯",
+      "description": "ईंट की योजना जो संगमरमर में बदली, 1387 से कंदोलिया खदान के इस्तेमाल का अधिकार, मिलान के बीच तक पानी के रास्ते मुफ़्त ढुलाई, 1920 में पानी के रास्ते ढुलाई का अंत, और आज भी चलती संगमरमर की कार्यशाला। #यात्रा #मिलान #travel #milan #duomodimilano"
+    }
+  },
+  "captions": {
+    "ko": [
+      "밀라노 대성당은 1387년부터 같은 채석장의 대리석을 써 왔습니다.",
+      "두오모는 원래 벽돌로 지을 계획이었는데, 밀라노의 통치자 잔 갈레아초 비스콘티가 대리석으로 바꿨습니다.",
+      "그는 성당을 짓는 쪽에 밀라노 북서쪽 칸돌리아 채석장을 쓰게 하고, 대리석을 물길로 무료로 나르게 했습니다.",
+      "돌은 강을 따라 마조레 호수로, 다시 티치노강과 운하로 내려온 뒤, 갑문을 지나 공사장에서 몇백 미터 떨어진 작은 호수에 닿았습니다.",
+      "대리석은 1920년까지 물길로 밀라노에 들어왔고, 그 뒤로는 도로로 옮겨졌습니다.",
+      "이 채석장은 지금도 대성당에 대리석을 대고, 밀라노의 작업장에서는 조각가들이 새 조각을 마무리합니다.",
+      "밀라노 여행 전에 저장해 두세요."
+    ],
+    "ja": [
+      "ミラノ大聖堂は、1387年からずっと同じ採石場の大理石を使っています。",
+      "ドゥオーモは当初れんがで建てる計画でしたが、ミラノの支配者ジャン・ガレアッツォ・ヴィスコンティが大理石に変えました。",
+      "彼は建設する側に、ミラノ北西のカンドリア採石場の使用と、大理石の無料の水上輸送を認めました。",
+      "石は川からマッジョーレ湖へ、ティチーノ川と運河を通り、水門を抜けて、工事現場から数百メートルの小さな湖に着きました。",
+      "大理石は1920年まで水路でミラノに運ばれ、その後は道路で運ばれるようになりました。",
+      "この採石場は今も大聖堂に大理石を届け、ミラノの作業場では彫刻家たちが新しい部材を仕上げています。",
+      "ミラノ旅行の前に保存しておいてください。"
+    ],
+    "es": [
+      "La catedral de Milán usa mármol de la misma cantera desde 1387.",
+      "El Duomo se planeó primero en ladrillo, hasta que el gobernante de Milán, Gian Galeazzo Visconti, eligió el mármol.",
+      "Concedió a los constructores el uso de la cantera de Candoglia, al noroeste de Milán, y el transporte gratuito del mármol por agua.",
+      "La piedra bajaba por un río al lago Mayor, seguía por el Ticino y un canal, y luego por esclusas hasta un pequeño lago a unos cientos de metros de la obra.",
+      "El mármol siguió llegando a Milán por agua hasta 1920, y después, por carretera.",
+      "La cantera sigue abasteciendo a la catedral, y en un taller de Milán hay escultores que terminan piezas nuevas para ella.",
+      "Guarda esto para tu viaje a Milán."
+    ],
+    "pt": [
+      "A catedral de Milão usa mármore da mesma pedreira desde 1387.",
+      "O Duomo foi planejado primeiro em tijolo, até que o governante de Milão, Gian Galeazzo Visconti, escolheu o mármore.",
+      "Ele concedeu aos construtores o uso da pedreira de Candoglia, a noroeste de Milão, e o transporte gratuito do mármore por água.",
+      "A pedra descia um rio até o Lago Maior, seguia pelo Ticino e por um canal, e passava por eclusas até um pequeno lago a algumas centenas de metros da obra.",
+      "O mármore continuou chegando a Milão por água até 1920 e, depois disso, por estrada.",
+      "A pedreira ainda abastece a catedral e, numa oficina em Milão, escultores terminam peças novas para ela até hoje.",
+      "Salve este vídeo para a sua viagem a Milão."
+    ],
+    "de": [
+      "Der Mailänder Dom verwendet seit 1387 Marmor aus demselben Steinbruch.",
+      "Der Dom war zuerst in Ziegel geplant, bis sich Mailands Herrscher Gian Galeazzo Visconti für Marmor entschied.",
+      "Er gewährte den Erbauern die Nutzung des Steinbruchs von Candoglia nordwestlich von Mailand und den kostenlosen Transport des Marmors auf dem Wasser.",
+      "Der Stein kam über einen Fluss zum Lago Maggiore, dann über den Ticino und einen Kanal, und durch Schleusen zu einem kleinen See, wenige hundert Meter von der Baustelle entfernt.",
+      "Bis 1920 kam der Marmor auf dem Wasserweg nach Mailand, danach auf der Straße.",
+      "Der Steinbruch beliefert den Dom bis heute, und in einer Marmorwerkstatt in Mailand vollenden Bildhauer noch heute neue Stücke für ihn.",
+      "Speichere das für deine Reise nach Mailand."
+    ],
+    "fr": [
+      "La cathédrale de Milan utilise le marbre de la même carrière depuis 1387.",
+      "Le Duomo devait d'abord être en brique, jusqu'à ce que le maître de Milan, Gian Galeazzo Visconti, choisisse le marbre.",
+      "Il a accordé aux bâtisseurs l'usage de la carrière de Candoglia, au nord-ouest de Milan, et le transport gratuit du marbre par voie d'eau.",
+      "La pierre descendait une rivière jusqu'au lac Majeur, suivait le Tessin et un canal, puis passait par des écluses jusqu'à un petit lac à quelques centaines de mètres du chantier.",
+      "Le marbre est arrivé à Milan par voie d'eau jusqu'en 1920, puis par la route.",
+      "La carrière fournit toujours la cathédrale et, dans un atelier de Milan, des sculpteurs achèvent encore aujourd'hui de nouvelles pièces.",
+      "Enregistrez cette vidéo pour votre voyage à Milan."
+    ],
+    "hi": [
+      "मिलान का कैथेड्रल 1387 से एक ही खदान का संगमरमर इस्तेमाल कर रहा है।",
+      "दुओमो को पहले ईंट से बनाने की योजना थी, फिर मिलान के शासक जान गालेआत्ज़ो विस्कोंती ने संगमरमर चुना।",
+      "उन्होंने निर्माताओं को मिलान के उत्तर-पश्चिम में कंदोलिया खदान इस्तेमाल करने और पानी के रास्ते संगमरमर मुफ़्त लाने की अनुमति दी।",
+      "पत्थर एक नदी से माज्जोरे झील, फिर तिचीनो नदी और एक नहर से होते हुए, जलद्वारों के रास्ते निर्माण स्थल से कुछ सौ मीटर दूर एक छोटी झील तक पहुँचता था।",
+      "1920 तक संगमरमर पानी के रास्ते मिलान आता रहा, और उसके बाद सड़क से।",
+      "यह खदान आज भी कैथेड्रल को पत्थर देती है, और मिलान की एक कार्यशाला में मूर्तिकार आज भी नए हिस्से तैयार करते हैं।",
+      "मिलान की यात्रा के लिए यह वीडियो सेव कर लीजिए।"
+    ]
+  }
+}

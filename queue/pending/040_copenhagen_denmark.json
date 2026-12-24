@@ -1,0 +1,180 @@
+{
+  "author": "claude",
+  "animal_key": "copenhagen_denmark",
+  "display": "Copenhagen",
+  "single": "Copenhagen",
+  "country": "Denmark",
+  "category": "europe_city",
+  "landmark_lock": "Copenhagen, Denmark — harbour, Nyhavn, canals and canal boats, harbour baths",
+  "confusion_pair": [
+    "Amsterdam",
+    "Stockholm"
+  ],
+  "angle": "best_things_to_do",
+  "format": "classic_trivia",
+  "hook_line": "For almost 50 years, it was forbidden to swim in Copenhagen's harbor. Today, it has three harbor baths.",
+  "hook": "SWIMMING HERE WAS BANNED UNTIL 2002",
+  "intro": "For almost 50 years, it was forbidden to swim in Copenhagen's harbor. Today, it has three harbor baths.",
+  "facts": [
+    "The ban came in 1954, because the water had become too polluted.",
+    "Right up until 1995, 93 outlets were still discharging the city's sewage into the harbor.",
+    "So Copenhagen modernized its sewers, and built huge underground basins that hold sewage and rainwater during storms.",
+    "In 2002, the water was clean enough for a harbor bath to open at Islands Brygge, close to the city center.",
+    "Heavy rain can still bring out a red flag. But in the 2025 swimming season, that bath was closed for only 4.2 percent of the time."
+  ],
+  "outro": "Save this for Copenhagen.",
+  "title_en": "Copenhagen Banned Harbor Swimming for Almost 50 Years 🤯",
+  "title_ko": "코펜하겐 항구는 50년 가까이 수영 금지였다 🤯",
+  "description_en": "The 1954 swimming ban, the 93 sewage outlets, the underground basins that hold back storm water, the harbor bath that opened in 2002, and how long it was closed in the 2025 season. #shorts #travel #copenhagen #harborbath #wander",
+  "description_ko": "1954년의 수영 금지, 하수가 나오던 배출구 93곳, 폭우 때 물을 가둬 두는 지하 저장조, 2002년에 문을 연 항구 수영장, 그리고 2025년 수영 시즌에 문을 닫은 시간까지. #여행 #코펜하겐 #항구수영 #덴마크여행",
+  "comment": "Copenhagen: would you swim at Islands Brygge, or stay on the canal boat?",
+  "tags": [
+    "shorts",
+    "travel",
+    "copenhagen",
+    "denmark",
+    "harbor bath",
+    "islands brygge",
+    "nyhavn",
+    "scandinavia",
+    "wander",
+    "travel tips"
+  ],
+  "pexels_keywords": [
+    "Copenhagen harbor",
+    "Copenhagen harbour swimming",
+    "Copenhagen canal boat",
+    "Copenhagen Nyhavn",
+    "Copenhagen waterfront",
+    "Copenhagen Islands Brygge"
+  ],
+  "fact_keywords": [
+    "Copenhagen harbor",
+    "Copenhagen canal",
+    "Copenhagen waterfront",
+    "Copenhagen harbour bath swimming",
+    "Copenhagen Nyhavn"
+  ],
+  "clips": [
+    [
+      38172504,
+      26292012,
+      32209105
+    ],
+    [
+      30672631,
+      30290488,
+      30379625
+    ],
+    [
+      32209107,
+      30706354,
+      30170394
+    ],
+    [
+      36804913,
+      30226546,
+      8243249
+    ],
+    [
+      35006214,
+      30812180,
+      30792554
+    ]
+  ],
+  "localizations": {
+    "ko": {
+      "title": "코펜하겐 항구는 50년 가까이 수영 금지였다 🤯",
+      "description": "1954년의 수영 금지, 하수가 나오던 배출구 93곳, 폭우 때 물을 가둬 두는 지하 저장조, 2002년에 문을 연 항구 수영장, 그리고 2025년 수영 시즌에 문을 닫은 시간까지. #여행 #코펜하겐 #항구수영 #덴마크여행"
+    },
+    "ja": {
+      "title": "コペンハーゲン港は50年近く遊泳禁止だった 🤯",
+      "description": "1954年の遊泳禁止、下水が流れ出ていた93か所の排出口、豪雨の水をためる地下の貯水槽、2002年に開いた港のプール、そして2025年のシーズンに閉まっていた時間まで。#旅行 #コペンハーゲン #港で泳ぐ #デンマーク旅行"
+    },
+    "es": {
+      "title": "Copenhague prohibió nadar en su puerto durante casi 50 años 🤯",
+      "description": "La prohibición de 1954, los 93 desagües, los depósitos subterráneos que retienen el agua de las tormentas, la piscina del puerto que abrió en 2002 y cuánto tiempo estuvo cerrada en la temporada de 2025. #viajes #copenhague #puerto #dinamarca"
+    },
+    "pt": {
+      "title": "Copenhague proibiu nadar no porto por quase 50 anos 🤯",
+      "description": "A proibição de 1954, as 93 saídas de esgoto, os reservatórios subterrâneos que seguram a água das tempestades, a piscina do porto aberta em 2002 e quanto tempo ela ficou fechada na temporada de 2025. #viagem #copenhague #porto #dinamarca"
+    },
+    "de": {
+      "title": "Im Hafen von Kopenhagen war Schwimmen fast 50 Jahre verboten 🤯",
+      "description": "Das Badeverbot von 1954, die 93 Abwasserauslässe, die unterirdischen Becken für Regenwasser, das Hafenbad von 2002 und wie lange es in der Saison 2025 geschlossen war. #reisen #kopenhagen #hafenbad #dänemark"
+    },
+    "fr": {
+      "title": "À Copenhague, nager dans le port a été interdit près de 50 ans 🤯",
+      "description": "L'interdiction de 1954, les 93 points de rejet des eaux usées, les bassins souterrains qui retiennent l'eau des orages, le bain du port ouvert en 2002 et la durée de sa fermeture pendant la saison 2025. #voyage #copenhague #port #danemark"
+    },
+    "hi": {
+      "title": "कोपेनहेगन के बंदरगाह में क़रीब 50 साल तैरना मना था 🤯",
+      "description": "1954 का प्रतिबंध, गंदे पानी के 93 निकास, तूफ़ानी बारिश का पानी रोकने वाले भूमिगत टैंक, 2002 में खुला बंदरगाह का स्विमिंग बाथ, और 2025 के सीज़न में वह कितने समय बंद रहा। #यात्रा #कोपेनहेगन #travel #copenhagen #harborbath"
+    }
+  },
+  "captions": {
+    "ko": [
+      "코펜하겐 항구에서는 50년 가까이 수영이 금지였습니다. 지금은 항구 수영장이 세 곳 있습니다.",
+      "금지된 건 1954년, 물이 너무 더러워졌기 때문입니다.",
+      "1995년까지도 배출구 93곳에서 도시의 하수가 항구로 흘러나왔습니다.",
+      "그래서 코펜하겐은 하수도를 새로 정비하고, 폭우 때 하수와 빗물을 가둬 두는 커다란 지하 저장조를 만들었습니다.",
+      "2002년, 도심 가까운 이슬란스 브뤼게에 항구 수영장이 문을 열 만큼 물이 깨끗해졌습니다.",
+      "지금도 큰비가 오면 빨간 깃발이 오를 수 있습니다. 하지만 2025년 수영 시즌에 이 수영장이 닫힌 시간은 4.2퍼센트뿐이었습니다.",
+      "코펜하겐 여행 전에 저장해 두세요."
+    ],
+    "ja": [
+      "コペンハーゲンの港は、50年近く遊泳禁止でした。今では港のプールが3か所あります。",
+      "禁止されたのは1954年。水がひどく汚れたためです。",
+      "1995年になっても、93か所の排出口から街の下水が港に流れ出ていました。",
+      "そこで市は下水道を新しくし、大雨のときに下水と雨水をためる巨大な地下の貯水槽を造りました。",
+      "2002年、街の中心に近いイスランス・ブリュッゲに港のプールを開設できるほど、水はきれいになりました。",
+      "今も大雨のあとは赤い旗が出ることがあります。それでも2025年の遊泳シーズンに、このプールが閉まっていた時間は4.2%だけでした。",
+      "コペンハーゲン旅行の前に保存しておいてください。"
+    ],
+    "es": [
+      "Durante casi 50 años estuvo prohibido nadar en el puerto de Copenhague. Hoy tiene tres piscinas portuarias.",
+      "La prohibición llegó en 1954, porque el agua estaba demasiado contaminada.",
+      "Todavía en 1995, 93 desagües vertían las aguas residuales de la ciudad al puerto.",
+      "Así que Copenhague modernizó su alcantarillado y construyó enormes depósitos subterráneos que retienen aguas residuales y de lluvia durante las tormentas.",
+      "En 2002, el agua estaba lo bastante limpia para abrir una piscina en el puerto, en Islands Brygge, cerca del centro.",
+      "Las lluvias fuertes aún pueden traer la bandera roja. Pero en la temporada de baño de 2025, esa piscina estuvo cerrada solo el 4,2 por ciento del tiempo.",
+      "Guarda esto para tu viaje a Copenhague."
+    ],
+    "pt": [
+      "Por quase 50 anos, foi proibido nadar no porto de Copenhague. Hoje ele tem três piscinas portuárias.",
+      "A proibição veio em 1954, porque a água tinha ficado poluída demais.",
+      "Até 1995, 93 saídas ainda despejavam o esgoto da cidade no porto.",
+      "Então Copenhague modernizou a rede de esgoto e construiu enormes reservatórios subterrâneos que seguram esgoto e água da chuva durante as tempestades.",
+      "Em 2002, a água estava limpa o bastante para abrir uma piscina no porto, em Islands Brygge, perto do centro.",
+      "Chuvas fortes ainda podem trazer a bandeira vermelha. Mas, na temporada de banho de 2025, essa piscina ficou fechada só 4,2 por cento do tempo.",
+      "Salve este vídeo para a sua viagem a Copenhague."
+    ],
+    "de": [
+      "Fast 50 Jahre lang war es verboten, im Hafen von Kopenhagen zu schwimmen. Heute gibt es dort drei Hafenbäder.",
+      "Das Verbot kam 1954, weil das Wasser zu stark verschmutzt war.",
+      "Noch bis 1995 leiteten 93 Auslässe das Abwasser der Stadt in den Hafen.",
+      "Also modernisierte Kopenhagen seine Kanalisation und baute riesige unterirdische Becken, die bei Unwettern Abwasser und Regenwasser zurückhalten.",
+      "2002 war das Wasser sauber genug, um in Islands Brygge, nahe der Innenstadt, ein Hafenbad zu eröffnen.",
+      "Bei starkem Regen kann noch immer die rote Flagge wehen. Aber in der Badesaison 2025 war dieses Bad nur 4,2 Prozent der Zeit geschlossen.",
+      "Speichere das für deine Reise nach Kopenhagen."
+    ],
+    "fr": [
+      "Pendant près de 50 ans, il a été interdit de nager dans le port de Copenhague. Aujourd'hui, il compte trois bains portuaires.",
+      "L'interdiction date de 1954, car l'eau était devenue trop polluée.",
+      "Jusqu'en 1995, 93 points de rejet déversaient encore les eaux usées de la ville dans le port.",
+      "Copenhague a donc modernisé ses égouts et construit d'immenses bassins souterrains qui retiennent les eaux usées et la pluie pendant les orages.",
+      "En 2002, l'eau était assez propre pour ouvrir un bain portuaire à Islands Brygge, près du centre-ville.",
+      "De fortes pluies peuvent encore faire hisser le drapeau rouge. Mais pendant la saison de baignade 2025, ce bain portuaire n'a été fermé que 4,2 pour cent du temps.",
+      "Enregistrez cette vidéo pour votre voyage à Copenhague."
+    ],
+    "hi": [
+      "क़रीब 50 साल तक कोपेनहेगन के बंदरगाह में तैरना मना था। आज वहाँ तीन हार्बर बाथ हैं।",
+      "यह रोक 1954 में लगी, क्योंकि पानी बहुत प्रदूषित हो चुका था।",
+      "1995 तक भी 93 निकास शहर का गंदा पानी बंदरगाह में छोड़ रहे थे।",
+      "इसलिए कोपेनहेगन ने अपना सीवर सिस्टम आधुनिक बनाया और बड़े भूमिगत टैंक बनाए, जो भारी बारिश में गंदा पानी और बारिश का पानी रोकते हैं।",
+      "2002 में पानी इतना साफ़ हो गया कि शहर के केंद्र के पास इसलैंड्स ब्रुगे में हार्बर बाथ खुल सका।",
+      "भारी बारिश में आज भी लाल झंडा लग सकता है। लेकिन 2025 के तैराकी सीज़न में यह हार्बर बाथ सिर्फ़ 4.2 प्रतिशत समय बंद रहा।",
+      "कोपेनहेगन की यात्रा के लिए यह वीडियो सेव कर लीजिए।"
+    ]
+  }
+}

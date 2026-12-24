@@ -1,0 +1,178 @@
+{
+  "author": "claude",
+  "animal_key": "florence_italy",
+  "display": "Florence",
+  "single": "Florence",
+  "country": "Italy",
+  "category": "europe_city",
+  "landmark_lock": "Florence, Italy — Ponte Vecchio over the Arno, jewelers' shops, Vasari Corridor, Duomo, Palazzo Vecchio",
+  "confusion_pair": [
+    "Venice",
+    "Rome"
+  ],
+  "angle": "history_story",
+  "format": "classic_trivia",
+  "hook_line": "Florence's Ponte Vecchio, the bridge of jewelers, used to be full of butchers.",
+  "hook": "THIS BRIDGE WAS FULL OF BUTCHERS",
+  "intro": "Florence's Ponte Vecchio, the bridge of jewelers, used to be full of butchers.",
+  "facts": [
+    "In 1442, the city moved its butchers onto the bridge, away from the center, so their waste could go straight into the river.",
+    "Then in 1565, Giorgio Vasari built a raised corridor for the ruling Medici family, and it ran right above the shops.",
+    "Grand Duke Ferdinando the First couldn't stand the smell, so in 1593, he ordered the butchers out, and goldsmiths and jewelers moved in.",
+    "That rule stuck. More than 430 years later, the bridge is still lined with jewelers and goldsmiths.",
+    "And in 1944, when retreating German forces blew up the other bridges in Florence, the bridge of jewelers was the only one they spared."
+  ],
+  "outro": "Save this for Florence.",
+  "title_en": "Florence's Bridge of Jewelers Was Once Full of Butchers 🤯",
+  "title_ko": "피렌체의 보석상 다리는 한때 정육점 거리였다 🤯",
+  "description_en": "Why Florence moved its butchers onto the Ponte Vecchio in 1442, the Medici corridor built above their shops in 1565, the 1593 order that brought in the goldsmiths, and how the bridge survived 1944. #shorts #travel #florence #pontevecchio #wander",
+  "description_ko": "1442년에 정육점을 베키오 다리로 옮긴 까닭, 1565년 가게 위로 지은 메디치 가문의 통로, 금세공인을 불러들인 1593년의 명령, 그리고 1944년에 이 다리만 살아남은 이야기까지. #여행 #피렌체 #베키오다리 #이탈리아여행",
+  "comment": "Florence: would you shop on the Ponte Vecchio, or watch it at sunset from the riverbank?",
+  "tags": [
+    "shorts",
+    "travel",
+    "florence",
+    "italy",
+    "ponte vecchio",
+    "medici",
+    "vasari corridor",
+    "tuscany",
+    "wander",
+    "travel tips"
+  ],
+  "pexels_keywords": [
+    "Florence Ponte Vecchio",
+    "Florence Arno river",
+    "Florence Ponte Vecchio sunset",
+    "Florence Palazzo Vecchio",
+    "Florence city aerial",
+    "Florence Duomo"
+  ],
+  "fact_keywords": [
+    "Florence Ponte Vecchio",
+    "Florence Arno river bridge",
+    "Florence Ponte Vecchio sunset",
+    "Florence city street",
+    "Florence aerial"
+  ],
+  "clips": [
+    [
+      30351604,
+      36704807,
+      38405595
+    ],
+    [
+      38405594,
+      38851709
+    ],
+    [
+      39354184,
+      38405592,
+      39761571
+    ],
+    [
+      38405589,
+      39761569,
+      38019489
+    ],
+    [
+      36837376,
+      38405593
+    ]
+  ],
+  "localizations": {
+    "ko": {
+      "title": "피렌체의 보석상 다리는 한때 정육점 거리였다 🤯",
+      "description": "1442년에 정육점을 베키오 다리로 옮긴 까닭, 1565년 가게 위로 지은 메디치 가문의 통로, 금세공인을 불러들인 1593년의 명령, 그리고 1944년에 이 다리만 살아남은 이야기까지. #여행 #피렌체 #베키오다리 #이탈리아여행"
+    },
+    "ja": {
+      "title": "フィレンツェの宝石商の橋は、かつて肉屋だらけだった 🤯",
+      "description": "1442年に肉屋がヴェッキオ橋へ移された理由、1565年に店の真上に造られたメディチ家の回廊、金細工師を呼び込んだ1593年の命令、そして1944年にこの橋だけが残った話まで。#旅行 #フィレンツェ #ヴェッキオ橋 #イタリア旅行"
+    },
+    "es": {
+      "title": "El puente de los joyeros de Florencia estuvo lleno de carnicerías 🤯",
+      "description": "Por qué Florencia llevó a sus carniceros al Ponte Vecchio en 1442, el corredor de los Médici construido sobre sus tiendas en 1565, la orden de 1593 que trajo a los orfebres y cómo el puente sobrevivió a 1944. #viajes #florencia #pontevecchio #italia"
+    },
+    "pt": {
+      "title": "A ponte dos joalheiros de Florença já foi cheia de açougues 🤯",
+      "description": "Por que Florença levou os açougueiros para a Ponte Vecchio em 1442, o corredor dos Médici construído sobre as lojas em 1565, a ordem de 1593 que trouxe os ourives e como a ponte sobreviveu a 1944. #viagem #florença #pontevecchio #italia"
+    },
+    "de": {
+      "title": "Die Brücke der Juweliere in Florenz war einst voller Metzger 🤯",
+      "description": "Warum Florenz seine Metzger 1442 auf den Ponte Vecchio schickte, der Medici-Gang von 1565 direkt über den Läden, der Befehl von 1593, der die Goldschmiede brachte, und wie die Brücke 1944 überstand. #reisen #florenz #pontevecchio #italien"
+    },
+    "fr": {
+      "title": "À Florence, le pont des bijoutiers était rempli de boucheries 🤯",
+      "description": "Pourquoi Florence a installé ses bouchers sur le Ponte Vecchio en 1442, le corridor des Médicis bâti au-dessus de leurs boutiques en 1565, l'ordre de 1593 qui a fait venir les orfèvres, et comment le pont a traversé 1944. #voyage #florence #pontevecchio #italie"
+    },
+    "hi": {
+      "title": "फ़्लोरेंस का जौहरियों वाला पुल कभी कसाइयों से भरा था 🤯",
+      "description": "1442 में फ़्लोरेंस ने कसाइयों को पोंते वेक्कियो पर क्यों भेजा, 1565 में दुकानों के ऊपर बना मेडिची परिवार का गलियारा, 1593 का आदेश जिससे सुनार आए, और 1944 में यह पुल कैसे बचा। #यात्रा #फ़्लोरेंस #travel #florence #pontevecchio"
+    }
+  },
+  "captions": {
+    "ko": [
+      "피렌체의 베키오 다리는 지금은 보석상 다리지만, 한때는 정육점으로 가득했습니다.",
+      "1442년, 시는 정육점을 중심가에서 떨어진 이 다리로 옮겨 찌꺼기를 강에 바로 버리게 했습니다.",
+      "1565년에는 조르조 바사리가 통치 가문인 메디치가를 위해 높은 통로를 지었는데, 이 통로가 가게 바로 위를 지나갔습니다.",
+      "냄새를 참지 못한 대공 페르디난도 1세는 1593년에 정육점을 내보냈고, 그 자리에 금세공인과 보석상이 들어왔습니다.",
+      "그 규칙은 그대로 남았습니다. 430년이 넘은 지금도 다리 위 가게는 보석상과 금세공점입니다.",
+      "1944년 후퇴하던 독일군이 피렌체의 다른 다리를 폭파했을 때도, 이 보석상 다리만은 남겨 두었습니다.",
+      "피렌체 여행 전에 저장해 두세요."
+    ],
+    "ja": [
+      "宝石商の橋として知られるフィレンツェのヴェッキオ橋は、かつて肉屋だらけでした。",
+      "1442年、市は肉屋を中心部から離れたこの橋に移し、くずをそのまま川へ流せるようにしました。",
+      "1565年には、ジョルジョ・ヴァザーリが統治者メディチ家のために高い回廊を造り、それが店の真上を通りました。",
+      "においに耐えられなかった大公フェルディナンド1世は、1593年に肉屋を立ち退かせ、代わりに金細工師と宝石商が入りました。",
+      "その決まりは今も続いています。430年余りがたった今も、橋の上には宝石店と金細工店が並んでいます。",
+      "1944年、撤退するドイツ軍がフィレンツェのほかの橋を爆破したときも、残されたのはこの宝石商の橋だけでした。",
+      "フィレンツェ旅行の前に保存しておいてください。"
+    ],
+    "es": [
+      "El Ponte Vecchio de Florencia, el puente de los joyeros, estuvo en otro tiempo lleno de carnicerías.",
+      "En 1442, la ciudad trasladó a sus carniceros al puente, lejos del centro, para que los desechos fueran directos al río.",
+      "Luego, en 1565, Giorgio Vasari construyó un corredor elevado para los Médici, la familia gobernante, y pasaba justo por encima de las tiendas.",
+      "El gran duque Fernando I no soportaba el olor, así que en 1593 echó a los carniceros, y llegaron los orfebres y joyeros.",
+      "La norma se mantuvo. Más de 430 años después, las tiendas del puente siguen siendo joyerías y orfebrerías.",
+      "Y en 1944, cuando las fuerzas alemanas en retirada volaron los demás puentes de Florencia, el de los joyeros fue el único que dejaron en pie.",
+      "Guarda esto para tu viaje a Florencia."
+    ],
+    "pt": [
+      "A Ponte Vecchio, em Florença, a ponte dos joalheiros, já foi cheia de açougues.",
+      "Em 1442, a cidade levou os açougueiros para a ponte, longe do centro, para que os restos fossem direto para o rio.",
+      "Depois, em 1565, Giorgio Vasari construiu um corredor elevado para os Médici, a família governante, e ele passava bem em cima das lojas.",
+      "O grão-duque Ferdinando I não suportava o cheiro. Em 1593, mandou os açougueiros embora, e entraram os ourives e joalheiros.",
+      "A regra ficou. Mais de 430 anos depois, as lojas da ponte ainda são joalherias e ourivesarias.",
+      "E em 1944, quando as forças alemãs em retirada explodiram as outras pontes de Florença, a dos joalheiros foi a única poupada.",
+      "Salve este vídeo para a sua viagem a Florença."
+    ],
+    "de": [
+      "Der Ponte Vecchio in Florenz, die Brücke der Juweliere, war früher voller Metzger.",
+      "1442 verlegte die Stadt ihre Metzger auf die Brücke, weg vom Zentrum, damit die Abfälle direkt in den Fluss gelangten.",
+      "1565 baute Giorgio Vasari dann einen erhöhten Gang für die herrschende Familie Medici, und der verlief direkt über den Läden.",
+      "Großherzog Ferdinando I. ertrug den Geruch nicht. Deshalb verbannte er die Metzger 1593 von der Brücke, und Goldschmiede und Juweliere zogen ein.",
+      "Die Regel blieb. Mehr als 430 Jahre später sind auf der Brücke noch immer Juweliere und Goldschmiede.",
+      "Und als die abziehenden deutschen Truppen 1944 die anderen Brücken von Florenz sprengten, verschonten sie nur die Brücke der Juweliere.",
+      "Speichere das für deine Reise nach Florenz."
+    ],
+    "fr": [
+      "Le Ponte Vecchio de Florence, le pont des bijoutiers, était autrefois rempli de boucheries.",
+      "En 1442, la ville a installé ses bouchers sur le pont, loin du centre, pour que les déchets partent directement dans le fleuve.",
+      "Puis, en 1565, Giorgio Vasari a construit un corridor surélevé pour les Médicis, la famille au pouvoir, juste au-dessus des boutiques.",
+      "Le grand-duc Ferdinand Ier ne supportait pas l'odeur : en 1593, il a chassé les bouchers, et les orfèvres et bijoutiers les ont remplacés.",
+      "La règle est restée. Plus de 430 ans après, les boutiques du pont sont toujours des bijouteries et des orfèvreries.",
+      "Et en 1944, quand les troupes allemandes en retraite ont fait sauter les autres ponts de Florence, celui des bijoutiers est le seul qu'elles ont épargné.",
+      "Enregistrez cette vidéo pour votre voyage à Florence."
+    ],
+    "hi": [
+      "फ़्लोरेंस का पोंते वेक्कियो आज जौहरियों का पुल है, लेकिन कभी यह कसाइयों से भरा रहता था।",
+      "1442 में शहर ने कसाइयों को केंद्र से दूर इस पुल पर भेज दिया, ताकि कचरा सीधे नदी में जाए।",
+      "फिर 1565 में जॉर्जियो वसारी ने शासक मेडिची परिवार के लिए एक ऊँचा गलियारा बनाया, जो ठीक दुकानों के ऊपर से गुज़रता था।",
+      "ग्रैंड ड्यूक फ़र्डिनांडो प्रथम से बदबू बर्दाश्त नहीं हुई। 1593 में उन्होंने कसाइयों को हटा दिया, और सुनार और जौहरी आ गए।",
+      "वह नियम बना रहा। 430 से ज़्यादा साल बाद भी पुल की दुकानें जौहरियों और सुनारों की ही हैं।",
+      "और 1944 में जब पीछे हटती जर्मन सेना ने फ़्लोरेंस के बाकी पुल उड़ा दिए, तब उसने सिर्फ़ जौहरियों के इस पुल को बख़्श दिया।",
+      "फ़्लोरेंस की यात्रा के लिए यह वीडियो सेव कर लीजिए।"
+    ]
+  }
+}

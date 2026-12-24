@@ -1,0 +1,178 @@
+{
+  "author": "claude",
+  "animal_key": "shanghai_china",
+  "display": "Shanghai",
+  "single": "Shanghai",
+  "country": "China",
+  "category": "asia_culture",
+  "landmark_lock": "Shanghai, China — Shanghai Tower, Pudong skyline, Oriental Pearl Tower, the Bund, Huangpu River",
+  "confusion_pair": [
+    "Hong Kong",
+    "Beijing"
+  ],
+  "angle": "iconic_landmarks",
+  "format": "classic_trivia",
+  "hook_line": "Shanghai Tower twists 120 degrees on its way up, and that twist helps it handle the wind.",
+  "hook": "THIS TOWER TWISTS TO HANDLE WIND",
+  "intro": "Shanghai Tower twists 120 degrees on its way up, and that twist helps it handle the wind.",
+  "facts": [
+    "At 632 meters, it's the tallest building in China, and at that height, wind is a serious problem.",
+    "Towers that keep the same shape all the way up are the easiest for wind to shake from side to side.",
+    "So the design team tested different shapes, chose a twist, and cut a notch that runs up the side.",
+    "According to its architects, that shape lowers the wind load by 24 percent compared with a standard rectangular tower, and saved 58 million dollars in materials.",
+    "And near the top, 270 wind turbines were installed to put the wind to work, making power for the exterior lights."
+  ],
+  "outro": "Save this for Shanghai.",
+  "title_en": "Shanghai Tower Twists to Handle the Wind 🤯",
+  "title_ko": "상하이 타워는 바람을 덜 받으려고 몸을 비틀었다 🤯",
+  "description_en": "Why Shanghai Tower twists 120 degrees, how wind shakes tall buildings, the shape its designers chose, the 24 percent lower wind load, and the 270 wind turbines near the top. #shorts #travel #shanghai #shanghaitower #wander",
+  "description_ko": "상하이 타워가 120도 비틀린 까닭, 높은 건물이 바람에 흔들리는 원리, 설계팀이 고른 모양, 24% 줄어든 바람 하중, 그리고 꼭대기 근처의 풍력 발전기 270대까지. #여행 #상하이 #상하이타워 #중국여행",
+  "comment": "Shanghai: would you go up Shanghai Tower, or watch the skyline from the Bund?",
+  "tags": [
+    "shorts",
+    "travel",
+    "shanghai",
+    "china",
+    "shanghai tower",
+    "pudong",
+    "skyscraper",
+    "the bund",
+    "wander",
+    "travel tips"
+  ],
+  "pexels_keywords": [
+    "Shanghai Tower",
+    "Shanghai skyline Pudong",
+    "Shanghai skyscrapers",
+    "Shanghai Oriental Pearl Tower",
+    "Shanghai Bund night",
+    "Shanghai Huangpu River"
+  ],
+  "fact_keywords": [
+    "Shanghai Tower",
+    "Shanghai skyline Pudong",
+    "Shanghai skyscrapers clouds",
+    "Shanghai Huangpu River",
+    "Shanghai skyline night"
+  ],
+  "clips": [
+    [
+      16032126,
+      31770420,
+      35473020
+    ],
+    [
+      15911231,
+      18803480
+    ],
+    [
+      37781171,
+      15911226
+    ],
+    [
+      35293394,
+      39324971,
+      15911233,
+      36546365
+    ],
+    [
+      15911234,
+      15911227
+    ]
+  ],
+  "localizations": {
+    "ko": {
+      "title": "상하이 타워는 바람을 덜 받으려고 몸을 비틀었다 🤯",
+      "description": "상하이 타워가 120도 비틀린 까닭, 높은 건물이 바람에 흔들리는 원리, 설계팀이 고른 모양, 24% 줄어든 바람 하중, 그리고 꼭대기 근처의 풍력 발전기 270대까지. #여행 #상하이 #상하이타워 #중국여행"
+    },
+    "ja": {
+      "title": "上海タワーは風をしのぐためにねじれている 🤯",
+      "description": "上海タワーが120度ねじれている理由、高い建物が風で揺れるしくみ、設計チームが選んだ形、24%減った風の荷重、そして頂上近くの風力発電機270基まで。#旅行 #上海 #上海タワー #中国旅行"
+    },
+    "es": {
+      "title": "La Torre de Shanghái se retuerce para soportar el viento 🤯",
+      "description": "Por qué la Torre de Shanghái gira 120 grados, cómo sacude el viento los edificios altos, la forma que eligieron sus diseñadores, un 24 por ciento menos de carga de viento y las 270 turbinas eólicas cerca de la cima. #viajes #shanghai #torredeshanghai #china"
+    },
+    "pt": {
+      "title": "A Torre de Xangai é torcida para lidar com o vento 🤯",
+      "description": "Por que a Torre de Xangai gira 120 graus, como o vento balança prédios altos, a forma escolhida pelos projetistas, a carga de vento 24 por cento menor e as 270 turbinas eólicas perto do topo. #viagem #xangai #torredexangai #china"
+    },
+    "de": {
+      "title": "Der Shanghai Tower ist verdreht, um dem Wind standzuhalten 🤯",
+      "description": "Warum sich der Shanghai Tower um 120 Grad dreht, wie Wind hohe Gebäude schwanken lässt, die Form, die das Planungsteam wählte, 24 Prozent weniger Windlast und die 270 Windturbinen nahe der Spitze. #reisen #shanghai #shanghaitower #china"
+    },
+    "fr": {
+      "title": "La tour de Shanghai est vrillée pour mieux résister au vent 🤯",
+      "description": "Pourquoi la tour de Shanghai est vrillée de 120 degrés, comment le vent fait bouger les gratte-ciel, la forme choisie par ses concepteurs, une charge de vent réduite de 24 % et les 270 éoliennes près du sommet. #voyage #shanghai #tourdeshanghai #chine"
+    },
+    "hi": {
+      "title": "शंघाई टावर हवा झेलने के लिए मुड़ा हुआ है 🤯",
+      "description": "शंघाई टावर 120 डिग्री क्यों मुड़ता है, हवा ऊँची इमारतों को कैसे हिलाती है, डिज़ाइनरों ने कौन-सा आकार चुना, 24 प्रतिशत कम हवा का भार, और चोटी के पास लगे 270 विंड टर्बाइन। #यात्रा #शंघाई #travel #shanghai #shanghaitower"
+    }
+  },
+  "captions": {
+    "ko": [
+      "상하이 타워는 위로 올라가면서 120도 비틀리는데, 이 모양이 바람을 견디는 데 도움을 줍니다.",
+      "높이 632미터로 중국에서 가장 높은 건물이고, 이 높이에서는 바람이 큰 문제입니다.",
+      "아래부터 위까지 모양이 똑같은 고층 건물이 바람에 옆으로 가장 잘 흔들립니다.",
+      "그래서 설계팀은 여러 모양을 시험한 끝에 비틀린 형태를 골랐고, 옆면을 따라 올라가는 홈도 냈습니다.",
+      "설계사에 따르면 이 모양은 일반적인 직사각형 건물보다 바람 하중을 24퍼센트 줄이고, 자재비 5,800만 달러를 아꼈습니다.",
+      "꼭대기 근처에는 풍력 발전기 270대를 달아, 바람으로 외부 조명에 쓸 전기를 만들게 했습니다.",
+      "상하이 여행 전에 저장해 두세요."
+    ],
+    "ja": [
+      "上海タワーは上に向かって120度ねじれていて、そのねじれが風をしのぐ助けになっています。",
+      "高さ632メートル、中国で最も高いビルです。この高さでは、風が大きな問題になります。",
+      "下から上まで同じ形のビルは、風で横にいちばん揺れやすいのです。",
+      "そこで設計チームはさまざまな形を試し、ねじれた形を選んで、側面に沿って上へ伸びる切り込みも入れました。",
+      "設計会社によると、この形は一般的な四角いビルに比べて風の荷重を24%減らし、材料費を5,800万ドル節約しました。",
+      "頂上近くには270基の風力発電機が取り付けられ、風で外側の照明用の電気をつくるようになっています。",
+      "上海旅行の前に保存しておいてください。"
+    ],
+    "es": [
+      "La Torre de Shanghái gira 120 grados al subir, y ese giro la ayuda a soportar el viento.",
+      "Con 632 metros, es el edificio más alto de China, y a esa altura el viento es un problema serio.",
+      "Las torres que mantienen la misma forma de abajo arriba son las que el viento sacude de lado a lado con más facilidad.",
+      "Así que el equipo de diseño probó distintas formas, eligió un giro y añadió una muesca que sube por el costado.",
+      "Según sus arquitectos, esa forma reduce la carga del viento un 24 por ciento frente a una torre rectangular estándar, y ahorró 58 millones de dólares en materiales.",
+      "Y cerca de la cima se instalaron 270 turbinas eólicas para aprovechar el viento y generar energía para la iluminación exterior.",
+      "Guarda esto para tu viaje a Shanghái."
+    ],
+    "pt": [
+      "A Torre de Xangai gira 120 graus até o topo, e essa torção ajuda o prédio a lidar com o vento.",
+      "Com 632 metros, é o prédio mais alto da China, e nessa altura o vento é um problema sério.",
+      "Torres que mantêm a mesma forma de baixo até em cima são as que o vento balança de um lado para o outro com mais facilidade.",
+      "Então a equipe de projeto testou várias formas, escolheu a torção e fez um entalhe que sobe pela lateral.",
+      "Segundo os arquitetos, essa forma reduz a carga do vento em 24 por cento em relação a uma torre retangular comum e economizou 58 milhões de dólares em materiais.",
+      "E, perto do topo, foram instaladas 270 turbinas eólicas para aproveitar o vento e gerar energia para a iluminação externa.",
+      "Salve este vídeo para a sua viagem a Xangai."
+    ],
+    "de": [
+      "Der Shanghai Tower dreht sich nach oben hin um 120 Grad, und das hilft ihm, mit dem Wind fertigzuwerden.",
+      "Mit 632 Metern ist er das höchste Gebäude Chinas, und in dieser Höhe ist Wind ein ernstes Problem.",
+      "Türme, die von unten bis oben gleich geformt sind, bringt der Wind am leichtesten seitlich ins Schwanken.",
+      "Also testete das Planungsteam verschiedene Formen, wählte die Drehung und schnitt eine Kerbe ein, die an der Seite hinaufläuft.",
+      "Laut dem Architekturbüro senkt diese Form die Windlast um 24 Prozent gegenüber einem normalen rechteckigen Turm und sparte 58 Millionen Dollar an Material.",
+      "Und nahe der Spitze wurden 270 Windturbinen eingebaut, die aus dem Wind Strom für die Außenbeleuchtung machen sollen.",
+      "Speichere das für deine Reise nach Shanghai."
+    ],
+    "fr": [
+      "La tour de Shanghai se vrille de 120 degrés en montant, et cette torsion l'aide à résister au vent.",
+      "Avec ses 632 mètres, c'est le plus haut bâtiment de Chine, et à cette hauteur, le vent est un vrai problème.",
+      "Les tours qui gardent la même forme de bas en haut sont celles que le vent secoue le plus facilement d'un côté à l'autre.",
+      "L'équipe de conception a donc testé plusieurs formes, choisi une torsion et creusé une encoche qui remonte le long de la façade.",
+      "Selon ses architectes, cette forme réduit la charge du vent de 24 % par rapport à une tour rectangulaire classique, et a permis d'économiser 58 millions de dollars de matériaux.",
+      "Et près du sommet, 270 éoliennes ont été installées pour exploiter le vent et alimenter l'éclairage extérieur.",
+      "Enregistrez cette vidéo pour votre voyage à Shanghai."
+    ],
+    "hi": [
+      "शंघाई टावर ऊपर जाते हुए 120 डिग्री मुड़ता है, और यह मोड़ उसे हवा झेलने में मदद करता है।",
+      "632 मीटर ऊँचा यह टावर चीन की सबसे ऊँची इमारत है, और इतनी ऊँचाई पर हवा एक गंभीर समस्या है।",
+      "जिन टावरों का आकार नीचे से ऊपर तक एक जैसा रहता है, उन्हें हवा सबसे आसानी से दाएँ-बाएँ हिलाती है।",
+      "इसलिए डिज़ाइन टीम ने अलग-अलग आकार परखे, मुड़ा हुआ आकार चुना, और बगल में ऊपर तक जाता एक खाँचा बनाया।",
+      "आर्किटेक्ट्स के मुताबिक़ यह आकार आम आयताकार टावर के मुक़ाबले हवा का भार 24 प्रतिशत घटाता है, और इससे सामग्री में 5.8 करोड़ डॉलर बचे।",
+      "और चोटी के पास 270 विंड टर्बाइन लगाए गए, ताकि हवा से बाहरी रोशनी के लिए बिजली बने।",
+      "शंघाई की यात्रा के लिए यह वीडियो सेव कर लीजिए।"
+    ]
+  }
+}
